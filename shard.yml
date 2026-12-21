@@ -1,0 +1,10 @@
+name: ara3477
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Container Gardening Sowing Calendar — turns a sowing day for containers into germination, harvest and succession dates (ARA 3477, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3477:
+    main: src/main.cr
