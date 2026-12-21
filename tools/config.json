@@ -1,0 +1,33 @@
+{
+ "n": 3477,
+ "name": "Container Gardening Sowing Calendar",
+ "function": "turns a sowing day for containers into germination, harvest and succession dates",
+ "palette": "#38bdf8",
+ "layout": "ledger",
+ "port": 34770,
+ "defaults": [
+  60.0,
+  8.0,
+  55.0,
+  14.0
+ ],
+ "result": [
+  68.0,
+  115.0,
+  74.0,
+  47.0
+ ],
+ "inputs": [
+  "Sowing day of year (1-365)",
+  "Germination (days)",
+  "Days to harvest",
+  "Succession interval (days)"
+ ],
+ "outputs": [
+  "Germination day",
+  "Harvest day",
+  "Next sowing day",
+  "Season length (days)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 40 H92 L84 104 H36Z\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"8\"/><path d=\"M24 40 H96\" stroke=\"#38bdf8\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>"
+}
